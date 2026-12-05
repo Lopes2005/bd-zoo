@@ -1,6 +1,6 @@
 # SQL and API Source Map
 
-Initialize the course's Zoo schema in PostgreSQL before loading these scripts.
+Initialize the Zoo schema from the BDist environment before loading these scripts.
 Use a development database and stop on SQL errors.
 
 1. Apply the integrity constraints in [01_integridade](../exercicios/01_integridade/).

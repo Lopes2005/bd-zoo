@@ -1,9 +1,8 @@
 # Zoo Database and Analytics
 
-A PostgreSQL database and Flask API for a fictional zoo, developed for the
-Databases course at Instituto Superior Técnico. The project covers integrity
-constraints, sample data, ticket sales, enclosure votes, and SQL analysis of
-attendance and revenue.
+A PostgreSQL database and Flask API for a fictional zoo. The API handles
+ticket sales and enclosure votes. SQL scripts enforce data integrity,
+load sample data, and analyze attendance and revenue.
 
 | Path | Contents |
 | --- | --- |
@@ -14,9 +13,9 @@ attendance and revenue.
 
 ## Run the API
 
-Use Python 3.13 and the course PostgreSQL environment. Set DATABASE_URL
-to a development database you control. The database routes need the
-course's Zoo schema, which was distributed with its environment.
+Use Python 3.13 and a PostgreSQL development database you control. Set
+DATABASE_URL to point to it. The data-backed routes require the Zoo schema
+from the BDist environment.
 
 ~~~sh
 cd app
