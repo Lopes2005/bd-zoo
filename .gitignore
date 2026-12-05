@@ -18,3 +18,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Course submission artifacts at the repository root
+/entrega-bd-*.ipynb
+/entrega-bd-*.zip
