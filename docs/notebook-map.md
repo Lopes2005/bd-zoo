@@ -1,51 +1,18 @@
-# Mapa Notebook → Ficheiros Fonte
+# SQL and API Source Map
 
-Este repositório serve apenas para guardar e versionar as soluções que depois serão copiadas manualmente para o notebook de entrega.
+Initialize the course's Zoo schema in PostgreSQL before loading these scripts.
+Use a development database and stop on SQL errors.
 
-## 1. Restrições de Integridade
+1. Apply the integrity constraints in [01_integridade](../exercicios/01_integridade/).
+2. Load [02_dados](../exercicios/02_dados/) in filename order: zones, enclosures,
+   species, animals, then ticket sales and access.
+3. Run the [integrity checks](../tests/01_integridade/) and
+   [data validation](../tests/02_dados/validate_ex2.sql).
+4. Run the [data engineering scripts](../exercicios/04_engenharia_dados/) in
+   filename order to create the sales view and populate profitability.
+5. Run the [analytics queries](../exercicios/05_consultas/), then use the
+   [index scripts](../exercicios/06_indices/) for query-plan comparisons.
 
-RI-1 → `sql/01_integridade/ri1.sql`
-
-RI-2 → `sql/01_integridade/ri2.sql`
-
-RI-3 → `sql/01_integridade/ri3.sql`
-
-RI-4 → `sql/01_integridade/ri4.sql`
-
-## 2. Preenchimento da Base de Dados
-
-Zonas → `sql/02_dados/01_zonas.sql`
-
-Recintos → `sql/02_dados/02_recintos.sql`
-
-Espécies → `sql/02_dados/03_especies.sql`
-
-Animais → `sql/02_dados/04_animais.sql`
-
-Vendas/Bilhetes/Acessos → `sql/02_dados/05_vendas_bilhetes_acessos.sql`
-
-## 3. Desenvolvimento da Aplicação
-
-Código Flask → `app/app.py`
-
-## 4. Engenharia de Dados
-
-Vista materializada → `sql/03_engenharia_dados/01_vendas_zoo.sql`
-
-Rentabilidade → `sql/03_engenharia_dados/02_rentabilidade.sql`
-
-## 5. Consultas
-
-Consulta 1 → `sql/04_consultas/q1.sql`
-
-Consulta 2 → `sql/04_consultas/q2.sql`
-
-Consulta 3 → `sql/04_consultas/q3.sql`
-
-Consulta 4 → `sql/04_consultas/q4.sql`
-
-## 6. Índices
-
-Consulta 1 — EXPLAIN + índice → `sql/05_indices/q1_indices.sql`
-
-Consulta 2 — EXPLAIN + índice → `sql/05_indices/q2_indices.sql`
+The runnable API is in [app/app.py](../app/app.py). The
+[application exercises](../exercicios/03_desenvolvimento_app/) contain the
+individual implementations used during development.

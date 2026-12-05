@@ -1,14 +1,9 @@
-# Exercício 2 — Solução e Validação
+# Sample Data and Validation
 
-Ordem recomendada de execução, depois do esquema e das RIs do Exercício 1:
+After creating the Zoo schema and applying the integrity constraints, load the
+SQL files in [sql/02_dados/](sql/02_dados/) in filename order. This creates
+zones, enclosures, species, animals, then ticket sales and access records.
 
-1. `sql/02_dados/01_zonas.sql`
-2. `sql/02_dados/02_recintos.sql`
-3. `sql/02_dados/03_especies.sql`
-4. `sql/02_dados/04_animais.sql`
-5. `sql/02_dados/05_vendas_bilhetes_acessos.sql`
-6. `tests/02_dados/validate_ex2.sql`
-
-Também existe `ex2_all.sql`, que concatena os ficheiros de dados pela ordem certa.
-
-No notebook, copiar cada ficheiro para a respetiva célula, removendo apenas comentários se quiserem encurtar a apresentação.
+As an alternative to the individual files, run [ex2_all.sql](ex2_all.sql).
+Then run [validate_ex2.sql](tests/02_dados/validate_ex2.sql) against the same
+database to verify the sample data.
